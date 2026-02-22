@@ -1,38 +1,133 @@
-.App {
+/* Global background */
+body {
+  background: linear-gradient(135deg, #0f9b8e, #1fc8a9);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main container */
+.container {
+  max-width: 450px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #0f172a;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+/* Balance section */
+.balance {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.balance h2 {
+  font-size: 30px;
+  color: #0f9b8e;
+}
+
+/* Income & Expense box */
+.inc-exp {
+  display: flex;
+  justify-content: space-between;
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.inc-exp div {
+  flex: 1;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.money.plus {
+  color: #16a34a;
+  font-weight: bold;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.money.minus {
+  color: #dc2626;
+  font-weight: bold;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Form */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #0f9b8e;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #0f9b8e;
   color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+form button:hover {
+  background: #0c7f73;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Transaction list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #f8fafc;
+  padding: 12px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  border-left: 6px solid;
+}
+
+li.plus {
+  border-color: #16a34a;
+}
+
+li.minus {
+  border-color: #dc2626;
+}
+
+/* Delete button */
+.delete-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #dc2626;
 }
